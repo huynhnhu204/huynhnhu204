@@ -16,8 +16,7 @@
 <br>
 
 <div align="center">
-  <!-- Typing SVG siêu màu mè với nhiều dải màu Neon thay đổi liên tục -->
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=28&pause=1000&color=00FFFF&multiline=true&width=600&height=100&lines=System.Booting...;Decrypting+Profile:+Huỳnh+Như;Codename:+Heyzun+Digital;Access+Granted.+Welcome+to+the+Matrix." alt="Typing effect" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=28&pause=1000&color=00FFFF&center=true&vCenter=true&width=600&height=60&lines=System.Booting...;Decrypting%20Profile:%20Hu%E1%BB%B3nh%20Nh%C6%B0;Codename:%20Heyzun%20Digital;Access%20Granted." alt="Typing effect" />
 </div>
 
 <div align="center">
