@@ -7,7 +7,7 @@
 </div>
 
 <div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=Karhacter.Karhacter&color=555555" />
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=huynhnhu204.huynhnhu204&color=555555" />
 </div>
 
 <br>
@@ -16,7 +16,7 @@
 <br>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=28&pause=1000&color=00FFFF&center=true&vCenter=true&width=600&height=60&lines=System.Booting...;Decrypting%20Profile:%20Hu%E1%BB%B3nh%20Nh%C6%B0;Codename:%20Heyzun%20Digital;Access%20Granted." alt="Typing effect" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=800&size=28&pause=1000&color=00FFFF&center=true&vCenter=true&width=600&height=60&lines=System.Booting...;Decrypting%20Profile:%20D%C6%B0%C6%A1ng%20%C4%90%C3%A0o%20Hu%E1%BB%B3nh%20Nh%C6%B0;Codename:%20Heyzun%20Digital;Access%20Granted." alt="Typing effect" />
 </div>
 
 <div align="center">
@@ -51,7 +51,7 @@
 
 > ▀▄▀▄▀▄ **IDENTITY RECORD** ▄▀▄▀▄▀
 > 
-> * **Identity:** Huỳnh Như | **`Heyzun Digital`**  
+> * **Identity:** Dương Đào Huỳnh Như | **`Heyzun Digital`**  
 > * **Status:** College Student / Developer  
 > * **Current Focus:** `Frontend Development` × `UI/UX`  
 > * **Loading Data:** `Python` & `FastAPI`  
@@ -102,13 +102,15 @@
 ### ❖ ［ ＳＹＳＴＥＭ＿ＳＴＡＴＳ ］
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Karhacter&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Karhacter&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
+  <!-- GitHub Stats và Streak Stats đã được chuyển sang username mới huynhnhu204 và đồng bộ theme Synthwave -->
+  <img src="https://github-readme-stats.vercel.app/api?username=huynhnhu204&show_icons=true&theme=synthwave&hide_border=true&bg_color=0D1117&title_color=00FFFF&icon_color=FF00FF&text_color=ffffff" alt="GitHub Stats" height="165" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=huynhnhu204&theme=synthwave&hide_border=true&background=0D1117&ring=00FFFF&fire=FF00FF&currStreakNum=ffffff" alt="GitHub Streak" height="165" />
 </div>
 
 <div align="center">
-  <!-- Widget hiển thị ngôn ngữ đang dùng nhiều nhất -->
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=synthwave&hide_border=true&bg_color=0D1117" alt="Top Languages" />
+  <br>
+  <!-- Widget Top Languages đồng bộ theo username huynhnhu204 -->
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=huynhnhu204&layout=compact&theme=synthwave&hide_border=true&bg_color=0D1117&title_color=00FFFF&text_color=ffffff" alt="Top Languages" />
 </div>
 
 <br>
