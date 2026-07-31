@@ -27,13 +27,6 @@ I build clean, responsive, and user-friendly web experiences with a strong focus
   <img src="https://skillicons.dev/icons?i=python,fastapi,mongodb,gcp,git,github,linux,figma&theme=light&perline=8" alt="Backend and development tools" />
 </div>
 
-## GitHub activity
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=huynhnhu204&show_icons=true&hide_border=true&theme=transparent" alt="Huỳnh Như's GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=huynhnhu204&layout=compact&hide_border=true&theme=transparent" alt="Most used languages" />
-</div>
-
 ---
 
 <div align="center">
