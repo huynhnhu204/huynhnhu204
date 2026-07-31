@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Huỳnh Như 👋
+# Hi, I'm Duong Huynh Nhu | Heyzun 👋
 
 ### Mobile & Web Developer
 
