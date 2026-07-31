@@ -8,6 +8,7 @@ I build reliable mobile applications and modern web experiences with a strong fo
 
 [![GitHub](https://img.shields.io/badge/GitHub-huynhnhu204-181717?style=flat-square&logo=github)](https://github.com/huynhnhu204)
 [![Email](https://img.shields.io/badge/Email-duonghuynhnhu.work%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:duonghuynhnhu.work@gmail.com)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-Contact-25D366?style=flat-square&logo=whatsapp&logoColor=white)](https://wa.me/qr/B2APEQG3IOGUE1)
 [![Profile Views](https://komarev.com/ghpvc/?username=huynhnhu204&style=flat-square&color=6f42c1)](https://github.com/huynhnhu204)
 
 📍 Thu Duc, Ho Chi Minh City, Vietnam · 📞 [(+84) 933 874 215](tel:+84933874215)
