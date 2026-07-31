@@ -17,14 +17,7 @@ I build clean, responsive, and user-friendly web experiences with a strong focus
 - 🌱 Currently expanding my backend knowledge with **Python** and **FastAPI**
 - ✨ Interested in building thoughtful digital products from idea to production
 - 🤝 Open to internship and junior opportunities where I can learn, contribute, and grow
-
-## Featured project
-
-### [TarotYizhun](https://tarotyizhun.vercel.app)
-
-A full-stack Tarot and numerology platform designed and developed with a strong focus on product experience, responsive interfaces, content management, payments, and admin operations.
-
-[Live website](https://tarotyizhun.vercel.app) · [Source code](https://github.com/huynhnhu204/TarotYizhun)
+- 📚 Outside of coding, I enjoy reading novels and exploring visual ideas
 
 ## Tech stack
 
